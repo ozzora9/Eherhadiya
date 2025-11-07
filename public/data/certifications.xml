@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<certifications>
+  <!-- 간호사 -->
+  <certification id="nurse" name="간호사 면허" category="의료" difficulty="고급">
+    <description>보건복지부 주관 간호사 면허 취득을 위한 국가시험</description>
+    <agency>한국보건의료인국가시험원</agency>
+    <exam round="2024년 제59회">
+      <registrationStart>2024-10-15</registrationStart>
+      <registrationEnd>2024-10-25</registrationEnd>
+      <writtenExam>2025-01-11</writtenExam>
+      <resultDate>2025-02-07</resultDate>
+      <writtenFee>55000</writtenFee>
+      <location name="서울 강남센터" lat="37.4979" lon="127.0276" address="서울시 강남구 테헤란로 212" />
+      <location name="부산 센텀센터" lat="35.1688" lon="129.1322" address="부산시 해운대구 센텀2로 25" />
+      <location name="대구 수성센터" lat="35.8583" lon="128.6311" address="대구시 수성구 달구벌대로 2397" />
+      <location name="인천 연수센터" lat="37.4100" lon="126.6786" address="인천시 연수구 송도과학로 32" />
+      <location name="광주 서구센터" lat="35.1522" lon="126.8534" address="광주시 서구 상무대로 772" />
+    </exam>
+  </certification>
+
+  <!-- 소방설비기사 -->
+  <certification id="fire-safety" name="소방설비기사(전기)" category="안전/소방" difficulty="중급">
+    <description>소방설비의 설계, 시공, 감리 및 유지관리 업무 전문자격</description>
+    <agency>한국산업인력공단</agency>
+    <exam round="2024-2회">
+      <registrationStart>2024-04-25</registrationStart>
+      <registrationEnd>2024-05-05</registrationEnd>
+      <writtenExam>2024-06-22</writtenExam>
+      <practicalRegistrationStart>2024-08-05</practicalRegistrationStart>
+      <practicalRegistrationEnd>2024-08-15</practicalRegistrationEnd>
+      <practicalExam>2024-10-12</practicalExam>
+      <resultDate>2024-11-08</resultDate>
+      <writtenFee>19400</writtenFee>
+      <practicalFee>28300</practicalFee>
+      <location name="서울 종로센터" lat="37.5726" lon="126.9794" address="서울시 종로구 종로 1" />
+      <location name="부산 사상센터" lat="35.1494" lon="128.9908" address="부산시 사상구 광장로 32" />
+      <location name="대전 유성센터" lat="36.3621" lon="127.3479" address="대전시 유성구 엑스포로 1" />
+    </exam>
+    <exam round="2025-1회">
+      <registrationStart>2025-01-10</registrationStart>
+      <registrationEnd>2025-01-20</registrationEnd>
+      <writtenExam>2025-03-08</writtenExam>
+      <practicalRegistrationStart>2025-04-14</practicalRegistrationStart>
+      <practicalRegistrationEnd>2025-04-24</practicalRegistrationEnd>
+      <practicalExam>2025-06-21</practicalExam>
+      <resultDate>2025-07-18</resultDate>
+      <writtenFee>19400</writtenFee>
+      <practicalFee>28300</practicalFee>
+      <location name="서울 강남센터" lat="37.4979" lon="127.0276" address="서울시 강남구 테헤란로 212" />
+      <location name="인천 남동센터" lat="37.4563" lon="126.7052" address="인천시 남동구 정각로 29" />
+    </exam>
+  </certification>
+
+  <!-- 세무사 -->
+  <certification id="tax-accountant" name="세무사" category="경제/회계" difficulty="고급">
+    <description>세무 관련 업무를 전문적으로 수행하는 국가전문자격</description>
+    <agency>국세청</agency>
+    <exam round="2024년 제59회">
+      <registrationStart>2024-05-13</registrationStart>
+      <registrationEnd>2024-05-24</registrationEnd>
+      <writtenExam>2024-07-13</writtenExam>
+      <resultDate>2024-11-08</resultDate>
+      <writtenFee>35000</writtenFee>
+      <location name="서울 대치센터" lat="37.4948" lon="127.0625" address="서울시 강남구 삼성로 512" />
+      <location name="부산 연제센터" lat="35.1762" lon="129.0752" address="부산시 연제구 중앙대로 1001" />
+      <location name="대구 중구센터" lat="35.8677" lon="128.5960" address="대구시 중구 동성로 145" />
+    </exam>
+  </certification>
+
+  <!-- 전기기사 -->
+  <certification id="electrical-engineer" name="전기기사" category="전기/전자" difficulty="중급">
+    <description>전기설비의 설계, 시공, 검사 및 유지보수 전문자격</description>
+    <agency>한국산업인력공단</agency>
+    <exam round="2024-3회">
+      <registrationStart>2024-08-19</registrationStart>
+      <registrationEnd>2024-08-29</registrationEnd>
+      <writtenExam>2024-10-05</writtenExam>
+      <practicalRegistrationStart>2024-11-04</practicalRegistrationStart>
+      <practicalRegistrationEnd>2024-11-14</practicalRegistrationEnd>
+      <practicalExam>2025-01-18</practicalExam>
+      <resultDate>2025-02-14</resultDate>
+      <writtenFee>19400</writtenFee>
+      <practicalFee>24200</practicalFee>
+      <location name="서울 노원센터" lat="37.6553" lon="127.0617" address="서울시 노원구 동일로 1414" />
+      <location name="경기 수원센터" lat="37.2636" lon="127.0286" address="경기도 수원시 영통구 광교로 107" />
+      <location name="부산 금정센터" lat="35.2424" lon="129.0919" address="부산시 금정구 중앙대로 1777" />
+      <location name="울산 남구센터" lat="35.5401" lon="129.3314" address="울산시 남구 삼산로 94" />
+    </exam>
+    <exam round="2025-1회">
+      <registrationStart>2025-02-10</registrationStart>
+      <registrationEnd>2025-02-20</registrationEnd>
+      <writtenExam>2025-04-12</writtenExam>
+      <practicalRegistrationStart>2025-05-19</practicalRegistrationStart>
+      <practicalRegistrationEnd>2025-05-29</practicalRegistrationEnd>
+      <practicalExam>2025-07-19</practicalExam>
+      <resultDate>2025-08-15</resultDate>
+      <writtenFee>19400</writtenFee>
+      <practicalFee>24200</practicalFee>
+      <location name="서울 강남센터" lat="37.4979" lon="127.0276" address="서울시 강남구 테헤란로 212" />
+      <location name="대전 중구센터" lat="36.3316" lon="127.4347" address="대전시 동구 중앙로 215" />
+    </exam>
+  </certification>
+
+  <!-- 건축기사 -->
+  <certification id="architect" name="건축기사" category="건축/토목" difficulty="중급">
+    <description>건축물의 설계, 공사감리 및 건축시공 관리 전문자격</description>
+    <agency>한국산업인력공단</agency>
+    <exam round="2024-3회">
+      <registrationStart>2024-08-05</registrationStart>
+      <registrationEnd>2024-08-15</registrationEnd>
+      <writtenExam>2024-09-28</writtenExam>
+      <practicalRegistrationStart>2024-10-28</practicalRegistrationStart>
+      <practicalRegistrationEnd>2024-11-07</practicalRegistrationEnd>
+      <practicalExam>2024-12-21</practicalExam>
+      <resultDate>2025-01-17</resultDate>
+      <writtenFee>19400</writtenFee>
+      <practicalFee>26900</practicalFee>
+      <location name="서울 서초센터" lat="37.4833" lon="127.0122" address="서울시 서초구 서초대로 396" />
+      <location name="경기 성남센터" lat="37.4456" lon="127.1280" address="경기도 성남시 분당구 야탑로 81번길 9" />
+      <location name="부산 해운대센터" lat="35.1628" lon="129.1633" address="부산시 해운대구 센텀중앙로 79" />
+    </exam>
+  </certification>
+
+  <!-- 정보처리기사 -->
+  <certification id="info-proc" name="정보처리기사" category="IT/컴퓨터" difficulty="중급">
+    <description>소프트웨어 개발 및 정보시스템 운영에 관한 전문지식을 평가하는 국가기술자격증</description>
+    <agency>한국산업인력공단</agency>
+    <exam round="2024-1회">
+      <registrationStart>2024-01-15</registrationStart>
+      <registrationEnd>2024-01-25</registrationEnd>
+      <writtenExam>2024-03-10</writtenExam>
+      <practicalRegistrationStart>2024-04-15</practicalRegistrationStart>
+      <practicalRegistrationEnd>2024-04-25</practicalRegistrationEnd>
+      <practicalExam>2024-06-02</practicalExam>
+      <resultDate>2024-06-28</resultDate>
+      <writtenFee>19400</writtenFee>
+      <practicalFee>22600</practicalFee>
+      <location name="서울 강남센터" lat="37.4979" lon="127.0276" address="서울시 강남구 테헤란로 212" />
+      <location name="부산 해운대센터" lat="35.1628" lon="129.1633" address="부산시 해운대구 센텀중앙로 79" />
+      <location name="대구 수성센터" lat="35.8583" lon="128.6311" address="대구시 수성구 달구벌대로 2397" />
+    </exam>
+    <exam round="2024-2회">
+      <registrationStart>2024-04-10</registrationStart>
+      <registrationEnd>2024-04-20</registrationEnd>
+      <writtenExam>2024-06-15</writtenExam>
+      <practicalRegistrationStart>2024-07-10</practicalRegistrationStart>
+      <practicalRegistrationEnd>2024-07-20</practicalRegistrationEnd>
+      <practicalExam>2024-09-07</practicalExam>
+      <resultDate>2024-10-04</resultDate>
+      <writtenFee>19400</writtenFee>
+      <practicalFee>22600</practicalFee>
+      <location name="서울 강남센터" lat="37.4979" lon="127.0276" address="서울시 강남구 테헤란로 212" />
+      <location name="인천 남동센터" lat="37.4563" lon="126.7052" address="인천시 남동구 정각로 29" />
+      <location name="광주 서구센터" lat="35.1522" lon="126.8534" address="광주시 서구 상무대로 772" />
+    </exam>
+    <exam round="2025-1회">
+      <registrationStart>2025-01-20</registrationStart>
+      <registrationEnd>2025-01-30</registrationEnd>
+      <writtenExam>2025-03-15</writtenExam>
+      <practicalRegistrationStart>2025-04-20</practicalRegistrationStart>
+      <practicalRegistrationEnd>2025-04-30</practicalRegistrationEnd>
+      <practicalExam>2025-06-14</practicalExam>
+      <resultDate>2025-07-11</resultDate>
+      <writtenFee>19400</writtenFee>
+      <practicalFee>22600</practicalFee>
+      <location name="서울 강남센터" lat="37.4979" lon="127.0276" address="서울시 강남구 테헤란로 212" />
+      <location name="대전 유성센터" lat="36.3621" lon="127.3479" address="대전시 유성구 엑스포로 1" />
+    </exam>
+  </certification>
+
+  <!-- 한국사능력검정시험 -->
+  <certification id="korean-history" name="한국사능력검정시험" category="인문/역사" difficulty="초급">
+    <description>한국사 전반에 대한 이해와 응용력을 평가하는 국사편찬위원회 주관 시험</description>
+    <agency>국사편찬위원회</agency>
+    <exam round="2024-1회">
+      <registrationStart>2024-02-01</registrationStart>
+      <registrationEnd>2024-02-15</registrationEnd>
+      <writtenExam>2024-03-23</writtenExam>
+      <resultDate>2024-04-12</resultDate>
+      <writtenFee>12000</writtenFee>
+      <location name="서울대학교" lat="37.4601" lon="126.9520" address="서울시 관악구 관악로 1" />
+      <location name="고려대학교" lat="37.5855" lon="127.0294" address="서울시 성북구 안암로 145" />
+      <location name="부산대학교" lat="35.2328" lon="129.0824" address="부산시 금정구 부산대학로 63번길 2" />
+      <location name="경북대학교" lat="35.8897" lon="128.6105" address="대구시 북구 대학로 80" />
+    </exam>
+    <exam round="2024-2회">
+      <registrationStart>2024-05-10</registrationStart>
+      <registrationEnd>2024-05-24</registrationEnd>
+      <writtenExam>2024-07-06</writtenExam>
+      <resultDate>2024-07-26</resultDate>
+      <writtenFee>12000</writtenFee>
+      <location name="연세대학교" lat="37.5665" lon="126.9387" address="서울시 서대문구 연세로 50" />
+      <location name="전남대학교" lat="35.1758" lon="126.9080" address="광주시 북구 용봉로 77" />
+      <location name="충남대학교" lat="36.3701" lon="127.3623" address="대전시 유성구 대학로 99" />
+    </exam>
+  </certification>
+
+  <!-- 공인중개사 -->
+  <certification id="real-estate" name="공인중개사" category="부동산" difficulty="고급">
+    <description>부동산 중개업무에 필요한 전문지식과 실무능력을 평가하는 국가전문자격시험</description>
+    <agency>한국산업인력공단</agency>
+    <exam round="2024년">
+      <registrationStart>2024-08-01</registrationStart>
+      <registrationEnd>2024-08-10</registrationEnd>
+      <writtenExam>2024-10-26</writtenExam>
+      <resultDate>2024-11-29</resultDate>
+      <writtenFee>25000</writtenFee>
+      <location name="서울 강남센터" lat="37.4979" lon="127.0276" address="서울시 강남구 테헤란로 212" />
+      <location name="서울 종로센터" lat="37.5726" lon="126.9794" address="서울시 종로구 종로 1" />
+      <location name="경기 수원센터" lat="37.2636" lon="127.0286" address="경기도 수원시 영통구 광교로 107" />
+      <location name="부산 중구센터" lat="35.1015" lon="129.0322" address="부산시 중구 중앙대로 26" />
+      <location name="인천 남동센터" lat="37.4563" lon="126.7052" address="인천시 남동구 정각로 29" />
+    </exam>
+  </certification>
+
+  <!-- 토익 -->
+  <certification id="toeic" name="TOEIC" category="어학/영어" difficulty="중급">
+    <description>영어 비즈니스 의사소통 능력을 평가하는 국제 공인 영어시험</description>
+    <agency>YBM 한국TOEIC위원회</agency>
+    <exam round="2025-01월">
+      <registrationStart>2024-12-20</registrationStart>
+      <registrationEnd>2025-01-10</registrationEnd>
+      <writtenExam>2025-01-19</writtenExam>
+      <resultDate>2025-02-03</resultDate>
+      <writtenFee>48500</writtenFee>
+      <location name="서울 강남센터" lat="37.4979" lon="127.0276" address="서울시 강남구 테헤란로 212" />
+      <location name="서울 종로센터" lat="37.5726" lon="126.9794" address="서울시 종로구 종로 1" />
+      <location name="부산 센터" lat="35.1628" lon="129.1633" address="부산시 해운대구 센텀중앙로 79" />
+    </exam>
+    <exam round="2025-02월">
+      <registrationStart>2025-01-20</registrationStart>
+      <registrationEnd>2025-02-07</registrationEnd>
+      <writtenExam>2025-02-16</writtenExam>
+      <resultDate>2025-03-03</resultDate>
+      <writtenFee>48500</writtenFee>
+      <location name="서울 강남센터" lat="37.4979" lon="127.0276" address="서울시 강남구 테헤란로 212" />
+      <location name="대구 센터" lat="35.8583" lon="128.6311" address="대구시 수성구 달구벌대로 2397" />
+      <location name="광주 센터" lat="35.1522" lon="126.8534" address="광주시 서구 상무대로 772" />
+    </exam>
+  </certification>
+
+  <!-- 운전면허 -->
+  <certification id="driving-license" name="운전면허 (1종보통)" category="교통" difficulty="초급">
+    <description>도로교통법에 따른 자동차 운전 능력을 평가하는 국가면허</description>
+    <agency>경찰청 도로교통공단</agency>
+    <exam round="상시시험">
+      <registrationStart>2024-01-01</registrationStart>
+      <registrationEnd>2025-12-31</registrationEnd>
+      <writtenExam>상시</writtenExam>
+      <resultDate>즉시</resultDate>
+      <writtenFee>10000</writtenFee>
+      <practicalFee>25000</practicalFee>
+      <location name="서울 강남운전면허시험장" lat="37.4937" lon="127.0351" address="서울시 강남구 도곡로 207" />
+      <location name="서울 도봉운전면허시험장" lat="37.6800" lon="127.0467" address="서울시 도봉구 마들로 656" />
+      <location name="부산 운전면허시험장" lat="35.2117" lon="129.0847" address="부산시 금정구 중앙대로 1777" />
+      <location name="인천 운전면허시험장" lat="37.4372" lon="126.6735" address="인천시 남동구 정각로 9" />
+      <location name="대구 운전면허시험장" lat="35.9062" lon="128.5919" address="대구시 동구 팔공로 227" />
+    </exam>
+  </certification>
+
+  <!-- 사회복지사 1급 -->
+  <certification id="social-worker" name="사회복지사 1급" category="사회복지" difficulty="중급">
+    <description>사회복지 업무 수행을 위한 국가자격증</description>
+    <agency>한국사회복지사협회</agency>
+    <exam round="2024년 제19회">
+      <registrationStart>2024-10-28</registrationStart>
+      <registrationEnd>2024-11-08</registrationEnd>
+      <writtenExam>2025-01-11</writtenExam>
+      <resultDate>2025-02-07</resultDate>
+      <writtenFee>35000</writtenFee>
+      <location name="서울 동대문센터" lat="37.5740" lon="127.0402" address="서울시 동대문구 왕산로 222" />
+      <location name="부산 동래센터" lat="35.2050" lon="129.0813" address="부산시 동래구 충렬대로 325" />
+      <location name="대구 달서센터" lat="35.8294" lon="128.5326" address="대구시 달서구 성서로 180" />
+      <location name="광주 북구센터" lat="35.1737" lon="126.9119" address="광주시 북구 용봉로 77" />
+    </exam>
+  </certification>
+
+  <!-- 유통관리사 2급 -->
+  <certification id="distribution" name="유통관리사 2급" category="유통/물류" difficulty="중급">
+    <description>유통 관련 업무의 기획, 관리 및 운영 전문자격</description>
+    <agency>대한상공회의소</agency>
+    <exam round="2024년 제41회">
+      <registrationStart>2024-09-23</registrationStart>
+      <registrationEnd>2024-10-04</registrationEnd>
+      <writtenExam>2024-11-09</writtenExam>
+      <resultDate>2024-12-06</resultDate>
+      <writtenFee>30000</writtenFee>
+      <location name="서울 중구센터" lat="37.5636" lon="126.9776" address="서울시 중구 세종대로 39" />
+      <location name="부산 중구센터" lat="35.1015" lon="129.0322" address="부산시 중구 중앙대로 63" />
+      <location name="대구 중구센터" lat="35.8677" lon="128.5960" address="대구시 중구 동성로 145" />
+    </exam>
+    <exam round="2025년 제42회">
+      <registrationStart>2025-03-10</registrationStart>
+      <registrationEnd>2025-03-21</registrationEnd>
+      <writtenExam>2025-05-10</writtenExam>
+      <resultDate>2025-06-06</resultDate>
+      <writtenFee>30000</writtenFee>
+      <location name="서울 중구센터" lat="37.5636" lon="126.9776" address="서울시 중구 세종대로 39" />
+      <location name="인천 중구센터" lat="37.4746" lon="126.6218" address="인천시 중구 공항로 424" />
+    </exam>
+  </certification>
+
+  <!-- 컴퓨터활용능력 1급 -->
+  <certification id="computer-skill" name="컴퓨터활용능력 1급" category="IT/컴퓨터" difficulty="초급">
+    <description>사무자동화 프로그램 활용 능력을 평가하는 국가기술자격</description>
+    <agency>대한상공회의소</agency>
+    <exam round="2025-1회">
+      <registrationStart>2025-01-06</registrationStart>
+      <registrationEnd>2025-01-10</registrationEnd>
+      <writtenExam>2025-01-18</writtenExam>
+      <practicalRegistrationStart>2025-02-03</practicalRegistrationStart>
+      <practicalRegistrationEnd>2025-02-07</practicalRegistrationEnd>
+      <practicalExam>2025-02-22</practicalExam>
+      <resultDate>2025-03-07</resultDate>
+      <writtenFee>19000</writtenFee>
+      <practicalFee>22000</practicalFee>
+      <location name="서울 영등포센터" lat="37.5262" lon="126.8967" address="서울시 영등포구 여의대로 24" />
+      <location name="경기 안양센터" lat="37.3944" lon="126.9568" address="경기도 안양시 동안구 관평로 182" />
+      <location name="부산 서면센터" lat="35.1576" lon="129.0599" address="부산시 부산진구 중앙대로 749" />
+      <location name="대전 서구센터" lat="36.3556" lon="127.3847" address="대전시 서구 둔산로 117" />
+    </exam>
+    <exam round="2025-2회">
+      <registrationStart>2025-03-17</registrationStart>
+      <registrationEnd>2025-03-21</registrationEnd>
+      <writtenExam>2025-04-05</writtenExam>
+      <practicalRegistrationStart>2025-04-21</practicalRegistrationStart>
+      <practicalRegistrationEnd>2025-04-25</practicalRegistrationEnd>
+      <practicalExam>2025-05-17</practicalExam>
+      <resultDate>2025-06-02</resultDate>
+      <writtenFee>19000</writtenFee>
+      <practicalFee>22000</practicalFee>
+      <location name="서울 강남센터" lat="37.4979" lon="127.0276" address="서울시 강남구 테헤란로 212" />
+      <location name="인천 부평센터" lat="37.5070" lon="126.7244" address="인천시 부평구 부평대로 55" />
+    </exam>
+  </certification>
+
+  <!-- 관광통역안내사 -->
+  <certification id="tour-guide" name="관광통역안내사(영어)" category="관광/여행" difficulty="중급">
+    <description>외국인 관광객에 대한 관광안내 및 통역 업무 전문자격</description>
+    <agency>한국관광공사</agency>
+    <exam round="2024년">
+      <registrationStart>2024-06-10</registrationStart>
+      <registrationEnd>2024-06-21</registrationEnd>
+      <writtenExam>2024-08-17</writtenExam>
+      <practicalRegistrationStart>2024-10-14</practicalRegistrationStart>
+      <practicalRegistrationEnd>2024-10-18</practicalRegistrationEnd>
+      <practicalExam>2024-11-23</practicalExam>
+      <resultDate>2025-01-10</resultDate>
+      <writtenFee>35000</writtenFee>
+      <practicalFee>45000</practicalFee>
+      <location name="서울 종로센터" lat="37.5726" lon="126.9794" address="서울시 종로구 종로 1" />
+      <location name="부산 중구센터" lat="35.1015" lon="129.0322" address="부산시 중구 중앙대로 63" />
+      <location name="제주 제주시" lat="33.4996" lon="126.5312" address="제주시 연동 1213-3" />
+    </exam>
+  </certification>
+
+  <!-- 주택관리사 -->
+  <certification id="housing-manager" name="주택관리사(보)" category="부동산" difficulty="중급">
+    <description>공동주택 관리에 관한 전문지식을 평가하는 국가전문자격</description>
+    <agency>한국산업인력공단</agency>
+    <exam round="2024년 제33회">
+      <registrationStart>2024-07-15</registrationStart>
+      <registrationEnd>2024-07-26</registrationEnd>
+      <writtenExam>2024-09-21</writtenExam>
+      <resultDate>2024-11-01</resultDate>
+      <writtenFee>30000</writtenFee>
+      <location name="서울 송파센터" lat="37.5145" lon="127.1060" address="서울시 송파구 올림픽로 300" />
+      <location name="경기 고양센터" lat="37.6583" lon="126.7675" address="경기도 고양시 일산동구 중앙로 1036" />
+      <location name="부산 사하센터" lat="35.1038" lon="128.9744" address="부산시 사하구 낙동대로 550번길 37" />
+      <location name="대구 북구센터" lat="35.8860" lon="128.5825" address="대구시 북구 학정로 100" />
+    </exam>
+  </certification>
+
+  <!-- 조리기능사 -->
+  <certification id="cooking" name="한식조리기능사" category="요리/조리" difficulty="초급">
+    <description>한식 조리에 관한 기능을 평가하는 국가기술자격</description>
+    <agency>한국산업인력공단</agency>
+    <exam round="2025-1회">
+      <registrationStart>2025-01-06</registrationStart>
+      <registrationEnd>2025-01-10</registrationEnd>
+      <writtenExam>2025-02-08</writtenExam>
+      <practicalRegistrationStart>2025-02-17</practicalRegistrationStart>
+      <practicalRegistrationEnd>2025-02-21</practicalRegistrationEnd>
+      <practicalExam>2025-03-22</practicalExam>
+      <resultDate>2025-04-11</resultDate>
+      <writtenFee>14500</writtenFee>
+      <practicalFee>28600</practicalFee>
+      <location name="서울 마포센터" lat="37.5636" lon="126.9050" address="서울시 마포구 월드컵로 212" />
+      <location name="경기 부천센터" lat="37.5034" lon="126.7660" address="경기도 부천시 원미구 중동로 203" />
+      <location name="부산 북구센터" lat="35.1965" lon="129.0603" address="부산시 북구 금곡대로 123" />
+    </exam>
+    <exam round="2025-2회">
+      <registrationStart>2025-04-07</registrationStart>
+      <registrationEnd>2025-04-11</registrationEnd>
+      <writtenExam>2025-05-10</writtenExam>
+      <practicalRegistrationStart>2025-05-19</practicalRegistrationStart>
+      <practicalRegistrationEnd>2025-05-23</practicalRegistrationEnd>
+      <practicalExam>2025-06-28</practicalExam>
+      <resultDate>2025-07-18</resultDate>
+      <writtenFee>14500</writtenFee>
+      <practicalFee>28600</practicalFee>
+      <location name="서울 강서센터" lat="37.5509" lon="126.8495" address="서울시 강서구 공항대로 251" />
+      <location name="대전 대덕센터" lat="36.3662" lon="127.4420" address="대전시 대덕구 한밭대로 1111" />
+    </exam>
+  </certification>
+
+  <!-- 물리치료사 -->
+  <certification id="physical-therapist" name="물리치료사" category="의료" difficulty="고급">
+    <description>물리치료에 관한 전문지식과 기술을 평가하는 국가면허</description>
+    <agency>한국보건의료인국가시험원</agency>
+    <exam round="2024년 제49회">
+      <registrationStart>2024-11-11</registrationStart>
+      <registrationEnd>2024-11-22</registrationEnd>
+      <writtenExam>2025-01-12</writtenExam>
+      <resultDate>2025-02-07</resultDate>
+      <writtenFee>55000</writtenFee>
+      <location name="서울 성동센터" lat="37.5633" lon="127.0380" address="서울시 성동구 왕십리로 222" />
+      <location name="부산 연제센터" lat="35.1762" lon="129.0752" address="부산시 연제구 중앙대로 1001" />
+      <location name="대구 달성센터" lat="35.7747" lon="128.4313" address="대구시 달성군 다사읍 세천로 51" />
+      <location name="광주 남구센터" lat="35.1330" lon="126.9026" address="광주시 남구 송암로 73" />
+    </exam>
+  </certification>
+
+  <!-- 변리사 -->
+  <certification id="patent-attorney" name="변리사" category="법률" difficulty="고급">
+    <description>특허, 실용신안 등 산업재산권에 관한 전문자격</description>
+    <agency>특허청</agency>
+    <exam round="2024년 제59회">
+      <registrationStart>2024-06-03</registrationStart>
+      <registrationEnd>2024-06-14</registrationEnd>
+      <writtenExam>2024-08-10</writtenExam>
+      <resultDate>2024-12-20</resultDate>
+      <writtenFee>50000</writtenFee>
+      <location name="서울 서초센터" lat="37.4833" lon="127.0122" address="서울시 서초구 서초대로 396" />
+      <location name="대전 서구센터" lat="36.3556" lon="127.3847" address="대전시 서구 둔산로 117" />
+    </exam>
+  </certification>
+
+  <!-- JLPT -->
+  <certification id="jlpt" name="일본어능력시험 (JLPT) N1" category="어학/일본어" difficulty="고급">
+    <description>일본어 능력을 측정하는 국제 공인 시험</description>
+    <agency>일본국제교류기금</agency>
+    <exam round="2025년 제1회">
+      <registrationStart>2025-02-24</registrationStart>
+      <registrationEnd>2025-03-17</registrationEnd>
+      <writtenExam>2025-07-06</writtenExam>
+      <resultDate>2025-08-25</resultDate>
+      <writtenFee>55000</writtenFee>
+      <location name="서울 종로센터" lat="37.5726" lon="126.9794" address="서울시 종로구 종로 1" />
+      <location name="서울 강남센터" lat="37.4979" lon="127.0276" address="서울시 강남구 테헤란로 212" />
+      <location name="부산 센터" lat="35.1628" lon="129.1633" address="부산시 해운대구 센텀중앙로 79" />
+      <location name="대구 센터" lat="35.8583" lon="128.6311" address="대구시 수성구 달구벌대로 2397" />
+    </exam>
+  </certification>
+
+  <!-- 공인중개사 추가 회차 -->
+  <certification id="real-estate-2025" name="공인중개사" category="부동산" difficulty="고급">
+    <description>부동산 중개업무에 필요한 전문지식과 실무능력을 평가하는 국가전문자격시험</description>
+    <agency>한국산업인력공단</agency>
+    <exam round="2025년">
+      <registrationStart>2025-08-04</registrationStart>
+      <registrationEnd>2025-08-13</registrationEnd>
+      <writtenExam>2025-10-25</writtenExam>
+      <resultDate>2025-11-28</resultDate>
+      <writtenFee>25000</writtenFee>
+      <location name="서울 강남센터" lat="37.4979" lon="127.0276" address="서울시 강남구 테헤란로 212" />
+      <location name="서울 종로센터" lat="37.5726" lon="126.9794" address="서울시 종로구 종로 1" />
+      <location name="경기 수원센터" lat="37.2636" lon="127.0286" address="경기도 수원시 영통구 광교로 107" />
+      <location name="경기 고양센터" lat="37.6583" lon="126.7675" address="경기도 고양시 일산동구 중앙로 1036" />
+      <location name="부산 중구센터" lat="35.1015" lon="129.0322" address="부산시 중구 중앙대로 26" />
+      <location name="인천 남동센터" lat="37.4563" lon="126.7052" address="인천시 남동구 정각로 29" />
+      <location name="대전 유성센터" lat="36.3621" lon="127.3479" address="대전시 유성구 엑스포로 1" />
+    </exam>
+  </certification>
+</certifications>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<certifications>
+  <exam>
+    <round>2024-1회</round>
+    <registrationStart>2024-01-15</registrationStart>
+    <registrationEnd>2024-01-25</registrationEnd>
+    <examDate>2024-03-10</examDate>
+    <resultDate>2024-04-05</resultDate>
+    <fee>25000</fee>
+    <location name="서울시험장" lat="37.5665" lon="126.9780" address="서울시 중구 세종대로 110"/>
+    <location name="부산시험장" lat="35.1796" lon="129.0756" address="부산시 해운대구 센텀중앙로 79"/>
+  </exam>
+  <exam>
+    <round>2024-2회</round>
+    <registrationStart>2024-04-10</registrationStart>
+    <registrationEnd>2024-04-20</registrationEnd>
+    <examDate>2024-06-15</examDate>
+    <resultDate>2024-07-10</resultDate>
+    <fee>27000</fee>
+    <location name="서울시험장" lat="37.5665" lon="126.9780" address="서울시 중구 세종대로 110"/>
+    <location name="대구시험장" lat="35.8714" lon="128.6014" address="대구시 수성구 동대구로 550"/>
+  </exam>
+  <exam>
+    <round>2024-3회</round>
+    <registrationStart>2024-07-05</registrationStart>
+    <registrationEnd>2024-07-15</registrationEnd>
+    <examDate>2024-09-14</examDate>
+    <resultDate>2024-10-08</resultDate>
+    <fee>27000</fee>
+    <location name="서울시험장" lat="37.5665" lon="126.9780" address="서울시 중구 세종대로 110"/>
+    <location name="광주시험장" lat="35.1595" lon="126.8526" address="광주시 서구 상무대로 772"/>
+  </exam>
+  <exam>
+    <round>2025-1회</round>
+    <registrationStart>2025-01-20</registrationStart>
+    <registrationEnd>2025-01-30</registrationEnd>
+    <examDate>2025-03-15</examDate>
+    <resultDate>2025-04-10</resultDate>
+    <fee>28000</fee>
+    <location name="서울시험장" lat="37.5665" lon="126.9780" address="서울시 중구 세종대로 110"/>
+    <location name="인천시험장" lat="37.4563" lon="126.7052" address="인천시 남동구 정각로 29"/>
+  </exam>
+</certifications>
+
+<terminals>
+  <terminal name="서울고속버스터미널" lat="37.5046" lon="127.0046" address="서울시 서초구 신반포로 194"/>
+  <terminal name="부산종합버스터미널" lat="35.1154" lon="129.0419" address="부산시 동구 중앙대로 206"/>
+  <terminal name="대구고속버스터미널" lat="35.8853" lon="128.5960" address="대구시 동구 동부로 149"/>
+  <terminal name="광주유스퀘어터미널" lat="35.1449" lon="126.9239" address="광주시 동구 제봉로 252"/>
+</terminals>

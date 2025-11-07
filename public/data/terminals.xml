@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<terminals>
+  <!-- 서울 -->
+  <terminal id="seoul-express" name="서울고속버스터미널" type="고속버스" lat="37.5046" lon="127.0046" address="서울시 서초구 신반포로 194" routes="250"/>
+  <terminal id="seoul-gangnam" name="센트럴시티(강남터미널)" type="시외버스" lat="37.5047" lon="127.0041" address="서울시 서초구 신반포로 176" routes="180"/>
+  <terminal id="seoul-dong" name="동서울종합터미널" type="종합" lat="37.5561" lon="127.0088" address="서울시 광진구 강변역로 50" routes="320"/>
+  <terminal id="seoul-nambu" name="서울남부터미널" type="시외버스" lat="37.4762" lon="126.9823" address="서울시 서초구 신반포로 194" routes="120"/>
+  <terminal id="seoul-station" name="서울역" type="KTX/기차" lat="37.5547" lon="126.9707" address="서울시 용산구 한강대로 405" routes="85"/>
+  <terminal id="gimpo-airport" name="김포국제공항" type="공항" lat="37.5586" lon="126.7942" address="서울시 강서구 하늘길 77" routes="45"/>
+  
+  <!-- 부산 -->
+  <terminal id="busan-종합" name="부산종합버스터미널" type="종합" lat="35.1154" lon="129.0419" address="부산시 동구 중앙대로 206" routes="280"/>
+  <terminal id="busan-sasang" name="부산서부시외버스터미널(사상)" type="시외버스" lat="35.1609" lon="128.9902" address="부산시 사상구 사상로 223" routes="150"/>
+  <terminal id="busan-haeundae" name="해운대고속버스터미널" type="고속버스" lat="35.1668" lon="129.1587" address="부산시 해운대구 중동2로 19" routes="45"/>
+  <terminal id="busan-station" name="부산역" type="KTX/기차" lat="35.1151" lon="129.0419" address="부산시 동구 중앙대로 206" routes="65"/>
+  <terminal id="gimhae-airport" name="김해국제공항" type="공항" lat="35.1795" lon="128.9386" address="부산시 강서구 공항진입로 108" routes="38"/>
+  
+  <!-- 대구 -->
+  <terminal id="daegu-express" name="대구고속버스터미널" type="고속버스" lat="35.8853" lon="128.5960" address="대구시 동구 동부로 149" routes="180"/>
+  <terminal id="daegu-west" name="대구서부정류장" type="시외버스" lat="35.8490" lon="128.5360" address="대구시 서구 국채보상로 488" routes="90"/>
+  <terminal id="daegu-dongdaegu" name="동대구역" type="KTX/기차" lat="35.8799" lon="128.6288" address="대구시 동구 동대구로 550" routes="72"/>
+  
+  <!-- 인천 -->
+  <terminal id="incheon-종합" name="인천종합터미널" type="종합" lat="37.4409" lon="126.7002" address="인천시 미추홀구 경인로 446번길 24" routes="220"/>
+  <terminal id="incheon-airport" name="인천국제공항" type="공항" lat="37.4602" lon="126.4407" address="인천시 중구 공항로 272" routes="120"/>
+  
+  <!-- 광주 -->
+  <terminal id="gwangju-usquare" name="광주유스퀘어터미널" type="종합" lat="35.1449" lon="126.9239" address="광주시 동구 제봉로 252" routes="210"/>
+  <terminal id="gwangju-station" name="광주송정역" type="KTX/기차" lat="35.1396" lon="126.7883" address="광주시 광산구 송정로8번길 41" routes="48"/>
+  
+  <!-- 대전 -->
+  <terminal id="daejeon-express" name="대전복합터미널" type="종합" lat="36.3374" lon="127.4156" address="대전시 동구 중앙로 215" routes="260"/>
+  <terminal id="daejeon-station" name="대전역" type="KTX/기차" lat="36.3316" lon="127.4347" address="대전시 동구 중앙로 215" routes="68"/>
+  
+  <!-- 울산 -->
+  <terminal id="ulsan-express" name="울산고속버스터미널" type="고속버스" lat="35.5573" lon="129.3409" address="울산시 남구 삼산로 94" routes="85"/>
+  
+  <!-- 경기 -->
+  <terminal id="suwon" name="수원종합버스터미널" type="종합" lat="37.2678" lon="127.0010" address="경기도 수원시 팔달구 덕영대로 924" routes="195"/>
+  <terminal id="seongnam" name="성남종합버스터미널" type="종합" lat="37.4456" lon="127.1280" address="경기도 성남시 분당구 야탑로 81번길 9" routes="130"/>
+  
+  <!-- 강원 -->
+  <terminal id="chuncheon" name="춘천시외버스터미널" type="시외버스" lat="37.8646" lon="127.7228" address="강원도 춘천시 경춘로 2341" routes="75"/>
+  <terminal id="gangneung" name="강릉고속버스터미널" type="고속버스" lat="37.7567" lon="128.8961" address="강원도 강릉시 경강로 2021" routes="65"/>
+  
+  <!-- 충청 -->
+  <terminal id="cheonan" name="천안종합버스터미널" type="종합" lat="36.8156" lon="127.1527" address="충남 천안시 동남구 만남로 1" routes="140"/>
+  <terminal id="cheongju" name="청주고속버스터미널" type="고속버스" lat="36.6279" lon="127.4897" address="충북 청주시 흥덕구 무심동로 459" routes="110"/>
+  
+  <!-- 전라 -->
+  <terminal id="jeonju" name="전주시외버스터미널" type="시외버스" lat="35.8456" lon="127.1223" address="전북 전주시 덕진구 팔달로 366" routes="160"/>
+  <terminal id="mokpo" name="목포종합버스터미널" type="종합" lat="34.7936" lon="126.4308" address="전남 목포시 백년대로 355" routes="95"/>
+  
+  <!-- 경상 -->
+  <terminal id="pohang" name="포항시외버스터미널" type="시외버스" lat="36.0328" lon="129.3658" address="경북 포항시 북구 중앙로 296" routes="88"/>
+  <terminal id="jinju" name="진주시외버스터미널" type="시외버스" lat="35.1925" lon="128.0751" address="경남 진주시 동진로 111" routes="105"/>
+  
+  <!-- 제주 -->
+  <terminal id="jeju-airport" name="제주국제공항" type="공항" lat="33.5113" lon="126.4931" address="제주시 공항로 2" routes="52"/>
+  <terminal id="jeju-intercity" name="제주시외버스터미널" type="시외버스" lat="33.5009" lon="126.5265" address="제주시 우령로 11" routes="45"/>
+  <terminal id="seogwipo" name="서귀포시외버스터미널" type="시외버스" lat="33.2536" lon="126.5601" address="제주 서귀포시 일주동로 8941" routes="32"/>
+  
+  <!-- 추가 경기 -->
+  <terminal id="anyang" name="안양종합버스터미널" type="종합" lat="37.3994" lon="126.9519" address="경기도 안양시 동안구 경수대로 755" routes="125"/>
+  <terminal id="uijeongbu" name="의정부버스터미널" type="종합" lat="37.7412" lon="127.0475" address="경기도 의정부시 평화로 525" routes="98"/>
+  <terminal id="pyeongtaek" name="평택시외버스터미널" type="시외버스" lat="36.9922" lon="127.0889" address="경기도 평택시 평택로 13번길 11" routes="82"/>
+  
+  <!-- 추가 강원 -->
+  <terminal id="wonju" name="원주고속버스터미널" type="고속버스" lat="37.3421" lon="127.9459" address="강원도 원주시 북원로 2439" routes="72"/>
+  <terminal id="sokcho" name="속초고속버스터미널" type="고속버스" lat="38.2074" lon="128.5918" address="강원도 속초시 중앙로 147" routes="48"/>
+  
+  <!-- 추가 충청 -->
+  <terminal id="chungju" name="충주고속버스터미널" type="고속버스" lat="36.9911" lon="127.9267" address="충북 충주시 호암동 836-5" routes="65"/>
+  <terminal id="jecheon" name="제천고속버스터미널" type="고속버스" lat="37.1325" lon="128.1910" address="충북 제천시 의림대로 260" routes="58"/>
+  <terminal id="asan" name="아산고속버스터미널" type="고속버스" lat="36.7897" lon="127.0022" address="충남 아산시 번영로 224번길 34" routes="70"/>
+  
+  <!-- 추가 전라 -->
+  <terminal id="iksan" name="익산고속버스터미널" type="고속버스" lat="35.9440" lon="126.9544" address="전북 익산시 무왕로 776" routes="78"/>
+  <terminal id="gunsan" name="군산시외버스터미널" type="시외버스" lat="35.9677" lon="126.7367" address="전북 군산시 백릉로 279" routes="64"/>
+  <terminal id="yeosu" name="여수종합버스터미널" type="종합" lat="34.7398" lon="127.7359" address="전남 여수시 망해동 1688-1" routes="92"/>
+  <terminal id="suncheon" name="순천종합버스터미널" type="종합" lat="34.9506" lon="127.4872" address="전남 순천시 왕지4길 6" routes="88"/>
+  
+  <!-- 추가 경상 -->
+  <terminal id="changwon" name="창원종합버스터미널" type="종합" lat="35.2279" lon="128.6811" address="경남 창원시 의창구 원이대로 362" routes="115"/>
+  <terminal id="gimhae" name="김해여객터미널" type="시외버스" lat="35.2344" lon="128.8804" address="경남 김해시 김해대로 2367" routes="72"/>
+  <terminal id="gyeongju" name="경주고속버스터미널" type="고속버스" lat="35.8356" lon="129.2114" address="경북 경주시 원화로 446" routes="68"/>
+  <terminal id="andong" name="안동버스터미널" type="종합" lat="36.5684" lon="128.7294" address="경북 안동시 경동로 763" routes="75"/>
+  <terminal id="gumi" name="구미고속버스터미널" type="고속버스" lat="36.1196" lon="128.3444" address="경북 구미시 송정대로 55" routes="82"/>
+  
+  <!-- KTX역 추가 -->
+  <terminal id="suseo-station" name="수서역" type="KTX/기차" lat="37.4874" lon="127.1020" address="서울시 강남구 광평로 281" routes="42"/>
+  <terminal id="gwangmyeong-station" name="광명역" type="KTX/기차" lat="37.4161" lon="126.8848" address="경기도 광명시 일직동 17-1" routes="38"/>
+  <terminal id="cheonan-asan-station" name="천안아산역" type="KTX/기차" lat="36.7944" lon="127.1045" address="충남 아산시 배방읍 희망로 100" routes="52"/>
+  <terminal id="osong-station" name="오송역" type="KTX/기차" lat="36.6163" lon="127.4299" address="충북 청주시 흥덕구 오송읍 오송생명2로 90" routes="45"/>
+  <terminal id="iksan-station" name="익산역" type="KTX/기차" lat="35.9481" lon="126.9527" address="전북 익산시 익산대로 468" routes="58"/>
+  <terminal id="singyeongju-station" name="신경주역" type="KTX/기차" lat="35.8432" lon="129.2681" address="경북 경주시 건천읍 신경주역로 80" routes="35"/>
+</terminals>
